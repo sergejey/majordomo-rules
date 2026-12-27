@@ -4,13 +4,13 @@
 <!-- source select -->
 <ul class="nav nav-tabs">
   <li[#if DATA_SOURCE!="rules" && DATA_SOURCE!=""#] [#else#] class="active"[#endif#]>
-   <a href="?data_source=rules">Rules</a>
+   <a href="?data_source=rules"><#LANG_RULES#></a>
   </li>
   <li[#if DATA_SOURCE!="rules_conditions"#] [#else#] class="active"[#endif#]>
-   <a href="?data_source=rules_conditions">Conditions</a>
+   <a href="?data_source=rules_conditions"><#LANG_CONDITIONS#></a>
   </li>
   <li[#if DATA_SOURCE!="rules_actions"#] [#else#] class="active"[#endif#]>
-   <a href="?data_source=rules_actions">Actions</a>
+   <a href="?data_source=rules_actions"><#LANG_ACTIONS#></a>
   </li>
 </ul>
 <!-- / source select -->

@@ -12,7 +12,10 @@ $dictionary=array(
 'OR'=>'ИЛИ',
 'ACTIVE'=>'Активно',
 'CONDITION'=>'Условие',
-'VALUE_UPDATED'=>'[значение обновилось]'
+'VALUE_UPDATED'=>'[значение обновилось]',
+
+'RULES_ADVANCED_CONDITION'=>'Расширенное условие',
+'RULES_CONDITION_TYPE'=>'Тип условия:',
 
 /* end module names */
 
