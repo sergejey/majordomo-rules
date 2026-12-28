@@ -16,8 +16,10 @@ $dictionary=array(
 
 'RULES_ADVANCED_CONDITION'=>'Расширенное условие',
 'RULES_CONDITION_TYPE'=>'Тип условия:',
-
+	'RULES_LOG_ERROR_IN_CODE' => 'Ошибка в коде правила: %s',
+	'RULES_LOG_ERROR_EXCEPTION' => 'Ошибка: исключение %s, %s.',
 /* end module names */
+
 
 
 );

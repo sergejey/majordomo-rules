@@ -15,7 +15,10 @@ $dictionary=array(
 'VALUE_UPDATED'=>'[значення оновилося]',
 'RULES_ADVANCED_CONDITION'=>'Розширена умова',
 'RULES_CONDITION_TYPE'=>'Тип умови:',
+	'RULES_LOG_ERROR_IN_CODE' => 'Помилка в коді правила: %s',
+	'RULES_LOG_ERROR_EXCEPTION' => 'Помилка: виняток %s, %s.',
 /* end module names */
+
 
 );
 
